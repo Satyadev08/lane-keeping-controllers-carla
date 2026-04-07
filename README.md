@@ -1,11 +1,8 @@
 # Pure Pursuit vs Stanley Controller: Lane Keeping in CARLA
 
-**A Comparative Study of Lateral Control Algorithms for Autonomous Lane Keeping**
-
-Final Project for EE267 - Autonomous Vehicles
+**A Comparative Study of Lateral Control Algorithms for Autonomous Lane Keeping*
 
 ---
-
 ## 📋 Project Overview
 
 This project implements and compares two widely-used lateral control algorithms for autonomous vehicles:
@@ -304,26 +301,13 @@ ModuleNotFoundError: No module named 'carla'
 3. **CARLA Simulator**:
    - Dosovitskiy, A., et al. (2017). "CARLA: An Open Urban Driving Simulator"
 
----
 
-## 👥 Author
-
-[Your Name]
-EE267 Final Project
-[Date]
-
----
-
-## 📄 License
-
-This project is for educational purposes as part of the EE267 course.
 
 ---
 
 ## 🙏 Acknowledgments
 
 - CARLA development team for the simulator
-- Course instructors and TAs
 - Pure Pursuit and Stanley algorithm original authors
 
 ---
